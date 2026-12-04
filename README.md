@@ -28,7 +28,7 @@ scripts/build-packages.sh      # VPM .zip + .unitypackage per package -> dist/
 
 ### Advanced
 
-Pre-commit hook: `git config core.hooksPath .githooks` (runs the meta and
+Pre-commit hook and git filters: `scripts/setup-git.sh` (runs the meta and
 manifest checks)
 
 Release:
